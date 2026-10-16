@@ -8,9 +8,10 @@ Les capes sont extrêmement présentes dans ce marché économique car, étant n
 [ 
 
 {| <!--met ton typesetting ici-->
-|case1
+|case1 || case2
 |- <!--séparateur de cases-->
-|case2
+|case3
+|case4
 |-
 |https://www.mediawiki.org/wiki/Help:Tables
 |-
