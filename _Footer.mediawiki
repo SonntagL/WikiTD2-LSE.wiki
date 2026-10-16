@@ -51,3 +51,5 @@ Les Minecons ont eu lieu chaque année jusqu'en 2016 laissant ensuite place aux 
 ===Les Capes Minecraft===
 
 Les '''Capes''' dans Minecraft sont des accessoires cosmetiques particulierement emblématiques devenus au fil des années de veritables symboles de prestige et d'ancienneté au sein de la communauté. Les capes les plus rares et celeberes sont les capes Minecon, offetes aux participants aux conventions.Leur rareté s'explique par leur distribution limité puisque seules les personnes ayant participé a ces evenement pouvaient initalement les obtenir. La cape Minecon 2011 par exemple est particulierement recherché en raison de son ancienneté. Il existe des capes plus exceptionelles encore notamment celles réservées aux employés de Mojang. Ces capes ne cessent de prendre de la valeur et forment un veritable '''Marché Economique'''. Voici les listes de toutes les capes existantes depuis la création du jeu : [https://fr.namemc.com/capes Capes]
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c4d5c928-a502-45a4-a68c-75ce0dbce75e" />
