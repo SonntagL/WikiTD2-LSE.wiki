@@ -8,12 +8,12 @@ Les capes sont extrêmement présentes dans ce marché économique car, étant n
 [ 
 
 {| <!--met ton typesetting ici-->
-|case1 || case2
+|case1 !! case2
 |- <!--séparateur de cases-->
 |case3
 |case4
 |-
-|https://www.mediawiki.org/wiki/Help:Tables
+|https://www.mediawiki.org/wiki/Help:Tables || case 5
 |-
 |colspan="2"| Croissant
 |}
