@@ -5,15 +5,6 @@ Au fil des années, Minecraft a vu apparaire un veritable marché reposant sur l
 <br>
 Les capes sont extrêmement présentes dans ce marché économique car, étant non transférables d'un compte à un autre, elles rendent immédiatement un compte rare et donc augmentent sa valeur. Il existe des plateformes spécialisées ou bien même des forums comme [https://oguser.com/ OG User] où l'on peut trouver ses comptes. Cependant ce marché génère tellement d'argent qu'il a favorisé l'escroquerie, le vol/ piratage de comptes. La revente de compte va pourtant à l'encontre des conditions d'utilisation de Microsoft mais malgré ça, cette économie continue d'évoluer et d'intéresser de plus en plus de monde, même plus de 15 ans après la sortie du jeu.
 
-[ 
-
-{| <!--met ton typesetting ici-->
-|case1 !! case2
-|- <!--séparateur de cases-->
-|case3
-|case4
-|-
-|https://www.mediawiki.org/wiki/Help:Tables || case 5
-|-
-|colspan="2"| Croissant
+{|
+|<img width="1206" height="2139" alt="image" src="https://github.com/user-attachments/assets/9f883d39-1815-44b6-a115-bc7136ec199d" />!!<img width="1206" height="2139" alt="image" src="https://github.com/user-attachments/assets/3951803f-289a-43c4-a518-87ce5657516d" />
 |}
