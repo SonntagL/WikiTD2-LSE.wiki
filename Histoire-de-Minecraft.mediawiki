@@ -7,6 +7,6 @@ Minecraft connait un prgression constante depuis sa sortie, atteignant la barre 
 '''Concept du jeu'''
 ----
 
-
-Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure (Woodland Mansion, Village, Desert Pyramid) permettant une avancée plus fluide et moins frustrante
+Minecraft possède trois modes de jeu : Créatif, Survie et Aventure. Etant un bac à sable, le jeu ne possède pas de but officiel, les joueurs ont donc décider que la "fin" du mode survie serait la défaite de l'Ender Dragon, les joueurs récoltent donc des ressources dans différents dimensions afin de s'équiper et débloquer le portail pour vaincre l'Ender Dragon.
+Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure (Woodland Mansion, Village, Desert Pyramid) permettant une avancée plus fluide et moins frustrante. Il possède également différents biomes (Océan, Rivière, Plaines, Forêts, Désert, etc), des grottes afin de récolter certains matériaux.
 
