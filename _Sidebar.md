@@ -13,3 +13,7 @@
 ## HISTOIRE
 ### Le mythos d'un jeu sans histoire
 ### (sous-partie 2) 
+
+***
+
+###### SOURCES
