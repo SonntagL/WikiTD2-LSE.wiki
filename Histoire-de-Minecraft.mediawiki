@@ -1,4 +1,4 @@
-'''Minecraft''' est un jeu de type bac à sable crée par Notch avec l'aide de la société Mojang qui deviendra par la suite Microsoft. Il apparaît pour la premère fois au grand public le 17 mai 2009 sous forme Classic pour plus tard sortie officiellement le 18 novembre 2011.
+'''[https://www.minecraft.net/fr-fr/store/minecraft-java-bedrock-edition-pc/ Minecraft]''' est un jeu de type bac à sable crée par Notch avec l'aide de la société Mojang qui deviendra par la suite Microsoft. Il apparaît pour la premère fois au grand public le 17 mai 2009 sous forme Classic pour plus tard sortie officiellement le 18 novembre 2011.
 
 Etant un jeu généré de façon procédurale à la base conçu pour fonctionner sur navigateur, il est finalement développer pour ordinateur en language java, et pour mobile dans sa version ''Bedrock Edition''. Par la suite des versions pour console sortent au fils des années, Xbox360 en 2012, Playstation 3 en 2013, Playstation 4 ainsi que Xbox One en 2014, Wii U en 2015, Nintendo Switch en 2017, et enfin Playstation 5 en 2024.
 
@@ -8,7 +8,7 @@ Minecraft connait un prgression constante depuis sa sortie, atteignant la barre 
 ----
 
 Minecraft possède trois modes de jeu : Créatif, Survie et Aventure. Etant un bac à sable, le jeu ne possède pas de but officiel, les joueurs ont donc décider que la "fin" du mode survie serait la défaite de l'Ender Dragon, les joueurs récoltent donc des ressources dans différents dimensions afin de s'équiper et débloquer le portail pour vaincre l'Ender Dragon.
-Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure (Woodland Mansion, Village, Desert Pyramid) permettant une avancée plus fluide et moins frustrante. Il possède également différents biomes (Océan, Rivière, Plaines, Forêts, Désert, etc), des grottes afin de récolter certains matériaux mais elles sont peuplé de montre qui apparaissent dans les endroits sombre et qui vont tous faire pour tuer les joueurs qu'il apperçoivent.
+Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure ([https://fr.minecraft.wiki/w/Manoir_des_bois/ Woodland Mansion], [https://fr.minecraft.wiki/w/Village/ Village], [https://minecraft.wiki/w/Desert_Pyramid/ Desert Pyramid]) permettant une avancée plus fluide et moins frustrante. Il possède également différents biomes (Océan, Rivière, Plaines, Forêts, Désert, etc), des grottes afin de récolter certains matériaux mais elles sont peuplé de montre qui apparaissent dans les endroits sombre et qui vont tous faire pour tuer les joueurs qu'il apperçoivent.
 
 '''Les mondes et dimensions'''
 ----
