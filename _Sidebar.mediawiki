@@ -4,11 +4,11 @@ __NOTOC__
 == [[|HOME]] ==
 
 == (titre partie Samuel) ==
-=== Présentation principale ===
+=== [[Histoire-de-Minecraft|Historique de Minecraft]] ===
 === (sous-partie 2) ===
 
 == (titre partie evan) ==
-=== [[Histoire-de-Minecraft|Histoire de Minecraft]] ===
+=== (sous-partie 1) ===
 === (sous-partie 2) ===
 
 == HISTOIRE ==
