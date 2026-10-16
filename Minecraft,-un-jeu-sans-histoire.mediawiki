@@ -15,7 +15,7 @@ La créativité des joueurs ne se limitent cependant pas qu'à leurs propres mon
 = Les mythes de Minecraft =
 Lorsque l'on parle de mythes sur '''Minecraft''', une chose nous viens tout de suite en tête si l'on est ne serait-ce qu'un tout petit peu familier avec le jeu : ''Herobrine'', un personnage effrayant et mystérieux dont l'histoire est raconté comme autour d'un feu de camp. C'est le cas également de nombreux autres mythes autour de ce jeu, qui sont pour la majorité des histoires d'horreur où qui cherchent à laisser un arrière-goût dans la bouche de ceux qui les écoutent la prochaine fois qu'ils partent explorer une grotte où une forêt sombre.<br/><br/>
 
-=== La légende d'Herobrine ===
+== La légende d'Herobrine ==
 ''Herobrine'' n'est pas le premier mythe propre au jeu, mais certainement le plus populaire. <br/>
 
 C'est en 2010, dans un poste 4chan, que le personnage est né, décrit comme un model de joueur par défaut avec les yeux blancs. Ce dernier ne se montrerais que rarement, construisant plutôt des structures mystérieuses, creusant des tunnels sans fin, ou observant le joueur juste à la bordure de leurs distance de rendue -une information qu'un monstre du jeu où un autre joueur n'est pas sensé pouvoir obtenir-.
