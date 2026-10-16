@@ -1,3 +1,0 @@
-# Bienvenu sur le wiki Minecraft(LSE edition) !
-
-...
