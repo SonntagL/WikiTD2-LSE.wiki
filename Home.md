@@ -3,7 +3,7 @@
 
 Home
 
-Samuel - présentation
+Samuel - présentation du jeu
 
 Samuel - 
 
