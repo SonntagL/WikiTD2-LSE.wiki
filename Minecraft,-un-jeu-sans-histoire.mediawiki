@@ -37,7 +37,10 @@ La légende des '''Bâtisseurs Anciens''' est une théorie fondée par les joueu
 * un temple abandonné au milieu du désert où de la jungle, remplis de pièges
 * un monument sous-marrin remplis de créatures
 * 
-<br/><br/>
+
+<img width="1366" height="768" alt="TheOldBuilders1" src="https://github.com/user-attachments/assets/0dfa5389-78b2-4971-841b-0b045b9e579d" />
+
+text<br/><br/>
 
 == The End Poem ==
 La '''Poème de l'Ender''' 
