@@ -1,2 +1,2 @@
 Depuis se création Minecraft possède une comunauté très important ayant des profiles très variés.
-Certains joueurs jouent pour se détendre et 
+Certains joueurs jouent pour se détendre, en construisant des batîments ou en explorant le monde. Et d'autres qui préfèrent la compétition, les mini-jeux, ou les serveurs multi-joueurs. Ces préférences ont crée deux communauté
