@@ -15,7 +15,16 @@ Le jeu plonge le joueur dans un monde généré de façon procédurale composé 
 
 Minecraft possède trois dimensions principales : l'Overworld, le Nether et l'End. L'Overworld est le monde dans lequel le joueur apparaît par défaut, il est compposé de plusieurs biomes , les plaînes, les océans, les forêts, les montagnes et les désert. Le joueur peut donc y récolter des ressources afin de construit un habitat, découvrir des villages, avoir des intéraction avec des villageois ou d'autres créature.
 
+<img width="1170" height="500" alt="image" src="https://github.com/user-attachments/assets/859faba3-8d7d-4bc3-a2df-770ff220ccbd" />
+
+
 Le Nether est une dimensions accessible grâce à un portal fait à partir d'obsidienne. Il s'agit d'un monde censé représenter l'enfer qui est principalement constituer de lave et de roches où pratiquement toutes les entités y résidant veulent nous tuer, comme par exemple les piglins, les blazes. C'est cependant dans cette dimensions que l'on trouve le minerait le plus rare du jeu.
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c92a0e6f-ea67-4abb-b4e8-281cdaf11ba2" />
+
+
 Enfin, il y a l'End qui est composé d'île flotantes dans le vide, lors de l'entrer dans l'End le joueur apparaît sur une grande île où avec ce que la plupart des joueurs considèrent comme le boss final du jeu : l'Ender Dragon qui marquent la fin de la survie de la plupart des joueurs. Cependant si le joueur veut continuer de jouer si sa suvie tout en continuant de progresser, il existe dans l'End des îles très loin de la grande île principale dont on peut normalement avoir accès uniquement après avoir vaincu l'Ender Dragon. Dans ces îles, il y à de toutes nouvelles structure appeler Cité de l'End, avec de nombreux trésors.
+
+<img width="854" height="505" alt="image" src="https://github.com/user-attachments/assets/b8ec45ac-4e0d-4a0c-af61-f4aa0b281a25" />
+
 
