@@ -1,3 +1,2 @@
-# Welcome to the WikiTD2-LSE wiki!
-
+# Bienvenu sur le wiki Minecraft(LSE edition) !
 ...
