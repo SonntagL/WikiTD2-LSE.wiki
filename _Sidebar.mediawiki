@@ -1,7 +1,7 @@
 __NOTOC__
 = Table des matières =
 
-== [[https://github.com/SonntagL/WikiTD2-LSE/wiki|HOME]] ==
+== [[|HOME]] ==
 
 == (titre partie Samuel) ==
 === Présentation principale ===
