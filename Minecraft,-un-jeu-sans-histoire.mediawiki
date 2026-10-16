@@ -1,5 +1,3 @@
-= Minecraft, un jeu sans histoire =
-
 '''Minecraft''' a été imaginé et conçu par ses créateurs pour être un jeu intemporel, sans histoire principale ni lore spécifique à découvrir.
 De ce fait, l'expérience cinématique du jeu dépendant entièrement des actions des joueurs, c'est ce qui permet aux plus créatif d'entre eux de créer des choses au delà de la construction où de la ''redstone''. <br/><br/>
 
