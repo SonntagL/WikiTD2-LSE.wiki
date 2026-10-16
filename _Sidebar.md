@@ -2,11 +2,11 @@
 
 ## HOME
 
-## FACADE
+## (titre partie Samuel)
 ### Présentation principale
 ### (sous-partie 2)
 
-## ...(partie evan)
+## (titre partie evan)
 ### (sous-partie 1)
 ### (sous-partie 2)
 
