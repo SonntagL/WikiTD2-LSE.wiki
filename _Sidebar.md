@@ -1,6 +1,6 @@
 # Table des matières
 
-## ACCEUIL
+## HOME
 
 ## FACADE
 ### Présentation principale
