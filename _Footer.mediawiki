@@ -1,4 +1,5 @@
-=== Les Minecraft Lives === 
+<img width="3607" height="749" alt="image" src="https://github.com/user-attachments/assets/bf628289-8f0e-4bc0-a63a-d09ad1e941e5" />
+
 ----
 Les Minecraft Lives anciennement appelés '''Minecon''' sont des evenements, des conventions organisées par '''<u>Mojang Studio</u>''' consacrées au jeu vidéo Minecraft.<br>
 Ces evenements ont été crées pour rassembler les passionnées du jeu venus du monde entier. Ils permettaient aux joueurs de rencontrer les developpeurs du jeu, de decouvrir les futures mises a jour et de participer a plusieurs activitées autour de Minecraft.<br>
@@ -44,3 +45,9 @@ Les Minecons ont eu lieu chaque année jusqu'en 2016 laissant ensuite place aux 
 : 2026 : 21 mars Minecraft Live (Printemps)
 : 2026 : 30 mai Minecraft Live (TwitchCon)
 : 2026 : 26 septembre Minecraft Live (Automne)
+
+----
+
+===Les Capes Minecraft===
+
+Les capes dans Minecraft sont des accessoires cosmetiques particulierement emblématiques devenus au fil des années de veritables symboles de prestige et d'ancienneté au sein de la communauté. Les capes les plus rares et celeberes sont les capes Minecon, offetes aux participants aux conventions.Leur rareté s'explique par leur distribution limité puisque seules les personnes ayant participé a ces evenement pouvaient initalement les obtenir. La cape Minecon 2011 par exemple est particulierement recherché en raison de leurs ancienneté. Des capes plus exceptionelles notamment celles réservées aux employés de Mojang.
