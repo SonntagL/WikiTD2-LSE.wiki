@@ -8,5 +8,14 @@ Minecraft connait un prgression constante depuis sa sortie, atteignant la barre 
 ----
 
 Minecraft possède trois modes de jeu : Créatif, Survie et Aventure. Etant un bac à sable, le jeu ne possède pas de but officiel, les joueurs ont donc décider que la "fin" du mode survie serait la défaite de l'Ender Dragon, les joueurs récoltent donc des ressources dans différents dimensions afin de s'équiper et débloquer le portail pour vaincre l'Ender Dragon.
-Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure (Woodland Mansion, Village, Desert Pyramid) permettant une avancée plus fluide et moins frustrante. Il possède également différents biomes (Océan, Rivière, Plaines, Forêts, Désert, etc), des grottes afin de récolter certains matériaux.
+Le jeu plonge le joueur dans un monde généré de façon procédurale composé de voxels représentant les matériaux (bois, eaux, fer, charbon, ect). Ce monde nouvellement généré possède différents structure (Woodland Mansion, Village, Desert Pyramid) permettant une avancée plus fluide et moins frustrante. Il possède également différents biomes (Océan, Rivière, Plaines, Forêts, Désert, etc), des grottes afin de récolter certains matériaux mais elles sont peuplé de montre qui apparaissent dans les endroits sombre et qui vont tous faire pour tuer les joueurs qu'il apperçoivent.
+
+'''Les mondes et dimensions'''
+----
+
+Minecraft possède trois dimensions principales : l'Overworld, le Nether et l'End. L'Overworld est le monde dans lequel le joueur apparaît par défaut, il est compposé de plusieurs biomes , les plaînes, les océans, les forêts, les montagnes et les désert. Le joueur peut donc y récolter des ressources afin de construit un habitat, découvrir des villages, avoir des intéraction avec des villageois ou d'autres créature.
+
+Le Nether est une dimensions accessible grâce à un portal fait à partir d'obsidienne. Il s'agit d'un monde censé représenter l'enfer qui est principalement constituer de lave et de roches où pratiquement toutes les entités y résidant veulent nous tuer, comme par exemple les piglins, les blazes. C'est cependant dans cette dimensions que l'on trouve le minerait le plus rare du jeu.
+
+Enfin, il y a l'End qui est composé d'île flotantes dans le vide, lors de l'entrer dans l'End le joueur apparaît sur une grande île où avec ce que la plupart des joueurs considèrent comme le boss final du jeu : l'Ender Dragon qui marquent la fin de la survie de la plupart des joueurs. Cependant si le joueur veut continuer de jouer si sa suvie tout en continuant de progresser, il existe dans l'End des îles très loin de la grande île principale dont on peut normalement avoir accès uniquement après avoir vaincu l'Ender Dragon. Dans ces îles, il y à de toutes nouvelles structure appeler Cité de l'End, avec de nombreux trésors.
 
