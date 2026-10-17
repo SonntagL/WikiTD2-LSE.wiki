@@ -3,15 +3,15 @@ Sujet : Créer un Wiki GitHub<br>
 Thème choisis : Minecraft<br>
 
 Wiki en français, écrit par :<br>
-* [[https://github.com/EvanMacDonald13|E.MacDo]]
+* [https://github.com/EvanMacDonald13 E.MacDo]
 ** [[|HOME]]
 ** [[Timeline-Minecraft-Live|Les évènements Minecraft]]
 ** [[Marché-Economique|Marché Économique]]
 
-* [[https://github.com/Samiel1510|Samuel]]
+* [https://github.com/Samiel1510 Samuel]
 ** [[Histoire-de-Minecraft|Historique de Minecraft]]
 ** [[La-communauté-de-Minecraft|La communauté]]
 
-* [[https://github.com/SonntagL|SonntagL]]
-** [[Minecraft, un jeu sans histoire|Les mythes d'un jeu sans histoire]] ===
+* [https://github.com/SonntagL SonntagL]
+** [[Minecraft, un jeu sans histoire|Les mythes d'un jeu sans histoire]]
 ** [[Modding-Minecraft|Le Modding Minecraft]]
