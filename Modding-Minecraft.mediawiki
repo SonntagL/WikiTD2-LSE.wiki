@@ -46,7 +46,7 @@ Cependant, une telle liberté viens avec un prix : contrairement à tous les aut
 ==== Lunar Client ====
 Contrairement aux précédent, <s>Lunar Client ne permet pas directement de charger des mods</s>*, car là n'est pas son intérêt principal, qui se penche à la place sur le Vanilla, en offrant de nombreux outils de gameplay : changer la météo, changer de mode de jeu facilement, aide de building, réduire ou cacher des effets visuel intrusifs, de la QoL, des améliorations dans le réalisme, de nettes améliorations de performances, en plus de preset prévus pour son utilisations sur certain serveurs l'autorisant. <br>
 <s>Malgré son manque de possibilité pour installer des mods, il apparait ici car il s'est trouvé une place parmis les clients Minecraft les plus utilisés, et ne pas permettre aux clients Vanilla d'être représenté ici aurait été injuste.</s>*<br>
-<blockquote>*information maintenant fausse, ils ont très récemment ajouté cette possibilité en glissant des mods dans le Launcher.</blockquote>
+<blockquote>*information maintenant fausse, ils ont très récemment ajouté cette possibilité, en glissant les fichiers de mods dans le Launcher.</blockquote>
 
 == Anciennes générations de mods ==
 
