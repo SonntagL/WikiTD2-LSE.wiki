@@ -58,7 +58,7 @@ Il est possible de lire le '''Poème de l'Ender''' après avoir battu le Dragon 
 
 Ce dernier est présenté sous la forme d'une discussion déjà en cours entre deux personnages et dont le joueur est le sujet. Ils décrivent le joueur comme un rêveur, l'appelant par son nom et admettant sa capacités à lire leurs pensées comme des mots sur un écran. Ils décriront tout du long la dédication du joueur, d'avoir accompli tant de choses -quoi qu'elles soient-, et lui rappelant d'une douce manière qu'il joue à un jeu, qu'il existe, qu'il fait parti de l'univers, et que l'univers l'aime.
 
-La discussion est profonde, et aucun mot autre que ceux du poème lui-même ne pourra lui faire justice, alors si vous avez 10 minutes nous vous suggérons fortement d'allez le lire !
-https://www.youtube.com/watch?v=j0JdZSvyfDk <br>
+La discussion est profonde, et aucun mot autre que ceux du poème lui-même ne pourra lui faire justice, alors si vous avez 10 minutes nous vous suggérons fortement d'allez le lire ! <br>
+https://end-poem.github.io/en/
 
 Malgré cette recommandation, il est important de ce rappeler que le '''Poème de l'Ender''' reste une expérience profondément personnelle et unique qui sera toujours plus impactante la première fous que vous 'finirez' le jeu après une longue aventure, seul ou accompagné d'amis durant votre voyage.
