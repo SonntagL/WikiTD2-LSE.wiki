@@ -17,4 +17,4 @@ __NOTOC__
 ----
 
 == SOURCES ==
-=== [[Sources Minecraft](Sources)] ===
+=== [[Sources|Sources Minecraft]] ===
