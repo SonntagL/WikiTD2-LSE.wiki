@@ -22,25 +22,43 @@ C'est en 2010, dans un poste 4chan, que le personnage est né, décrit comme un 
 
 {|
 | <img width="426" height="699" alt="Poste original première observation de Herobrine" src="https://github.com/user-attachments/assets/827e7102-96a6-41c9-85a4-c8641a4dbd3a"/><br/>
+('''Herobrine''' visible à gauche de l'image, dans la brume au pied de la colline)<br/><br/>
 | <img width="300" height="630" alt="image de Hero" src="https://github.com/user-attachments/assets/32df76d8-e12e-4100-bd55-25f2d5d2c0b4" />
 |}
-('''Herobrine''' est visible à gauche de l'image, dans la brume au pied de la colline)<br/><br/>
 
 La légende explosera surtout en popularité le jour où un streamer changera une texture de peinture pour y afficher le modèle présumé de '''Herobrine''', et l'utilisera pour inventer une fausse rencontre puis rapidement quitter le jeu avant qui quiconque ne puisse découvrir la supercherie. C'est à partir de cet évènement que la communauté de '''Minecraft''' commencera elle-même à poster leurs propres "rencontre avec Herobrine" en décrivant des évènements similaires. Ce qui attirera même l'attention de Mojang, qui se prêtera au jeu et ajoutera dans de nombreux patch notes qui suivent la mention de "Retiré Herobrine".<br/><br/>
 
 La raison pour le pic de popularité de cette légende provient non seulement de désir des internautes de faire partie de la communauté naissante de ce jeu, mais également grâce à la trend "Creepypasta" très rependue à ce moment, et dans laquelle il a naturellement pu y trouver sa place.<br/><br/>
 
 == Ancient Builders ==
-La légende des '''Bâtisseurs Anciens''' est une théorie fondée par les joueurs les plus priant de lore qui cherchent à faire un lien entre les différent éléments inexpliqués du jeu : les monstres, les structures, les différentes dimensions, la progression du jeu. <br/>
+L'histoire des '''Bâtisseurs Anciens''' est une théorie fondée par les joueurs les plus priant de lore qui cherchent à faire un lien entre les différent éléments inexpliqués du jeu : les monstres, les structures, les différentes dimensions, la progression du jeu. <br/>
 
 <u>''Mojang''</u> ayant conçu les différents éléments du jeu sans réelle histoire unique à raconter, chaque structure ainsi que les monstres et entités qui y sont associés racontent leurs propre courtes histoires sans réel lien les unes entre les autres : 
 * un temple abandonné au milieu du désert où de la jungle, remplis de pièges
-* un monument sous-marrin remplis de créatures
-* 
+* un monument sous-marin remplis de créatures étrangement protectrices
+* des forteresses surplombant des océans de lave a l'architecture complexe pourtant dénuées de créatures intelligentes
+* des portails abandonnée menant vers d'autres dimensions, certains cachés dans des donjons où villages souterrains mystérieux
+Tous ces éléments seront justifiés par les joueurs via l'existence d'une civilisation ancienne nommés les '''Bâtisseurs Anciens''' ou '''Ancient Builders''' en anglais, une civilisation d'ingénieurs et d'architectes brillants étudiant le voyage multidimensionnel. Il est dit que la curiosité des Bâtisseurs Anciens les auraient menés à explorer la dimension du ''Nether'' peu après l'avoir découverte, et à accidentellement invoquer le Wither, une créature fondée d'âmes défuntes données corps et ne cherchant que la destruction et la mort. Suite à cette tragédie, les Bâtisseurs se seraient séparés en de nombreux groupes afin d'assurer leurs survie : dans les océans, dans le ''Nether'', dans les souterrains, et développant même plus de technologies de portails dimensionnels, notamment afin d'atteindre ''l'Ender'' et le ''Sift''... Cependant, ils auraient tous périt d'une manière où d'une autre, des catastrophoes, des attaques du Wither ou de hordes de monstres, où bien par leurs propres créations : les Gardiens, le Dragon de l'Ender, le Warden.
 
-<img width="1366" height="768" alt="TheOldBuilders1" src="https://github.com/user-attachments/assets/0dfa5389-78b2-4971-841b-0b045b9e579d" />
+<img width="1366" height="768" alt="Old Builders de Minecraft Story Mode obscurcis pour illustrer seulement. Ne pas confondre les Old Builders avec les Ancien Builders" src="https://github.com/user-attachments/assets/0dfa5389-78b2-4971-841b-0b045b9e579d" />
 
-text<br/><br/>
+Rien dans cette théorie n'a était prouvé officiellement, mais le fait que de nouvelles structures énigmatiques comme celles-ci soient ajoutées semble renforcer l'idée que quelqu'un les à une fois créées avant l'arrivée du Joueur.
+
 
 == The End Poem ==
-La '''Poème de l'Ender''' 
+Le '''Poème de l'Ender''' est un poème écrit par [https://en.wikipedia.org/wiki/Julian_Gough Julian Gough] en 2011, ce dernier ayant été invité par [https://en.wikipedia.org/wiki/Markus_Persson Markus Presson]''(aussi connu sous l'alias de Notch)'' à créer une courte histoire pour la fin de son jeu '''Minecraft'''.
+
+<br/>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ddf1fde1-bedc-4dca-93e2-aaa4b9a3db9c" />
+<br/>
+
+Le '''Poème de l'Ender''' à pendant longtemps été décortiqué par les joueurs, le décrivant comme déroutant mais grandement apprécié par la communauté entière. En 2022, longtemps après l'achat de '''Minecraft''' par '''Microsoft''', Julian Gough s'est manifesté afin d'expliquer qu'il n'avais pas signé de contrat pour l'utilisation de son Poème par la compagnie, mais ne désirant pas détacher ce dernier du jeu -tout comme le reste de la communauté-, il a décidé de le publier sous la sphère du domaine publique.
+
+Il est possible de lire le '''Poème de l'Ender''' après avoir battu le Dragon de l'Ender, et avoir sauté dans le portail qu'il a ouvert afin de retourner dans '''l'Overworld''', la dimension principale de Minecraft. Suite à quoi le joueur se réveillera au pied de son lit.
+
+Ce dernier est présenté sous la forme d'une discussion déjà en cours entre deux personnages et dont le joueur est le sujet. Ils décrivent le joueur comme un rêveur, l'appelant par son nom et admettant sa capacités à lire leurs pensées comme des mots sur un écran. Ils décriront tout du long la dédication du joueur, d'avoir accompli tant de choses -quoi qu'elles soient-, et lui rappelant d'une douce manière qu'il joue à un jeu, qu'il existe, qu'il fait parti de l'univers, et que l'univers l'aime.
+
+La discussion est profonde, et aucun mot autre que ceux du poème lui-même ne pourra lui faire justice, alors si vous avez 10 minutes nous vous suggérons fortement d'allez le lire !
+https://www.youtube.com/watch?v=j0JdZSvyfDk <br>
+
+Malgré cette recommandation, il est important de ce rappeler que le '''Poème de l'Ender''' reste une expérience profondément personnelle et unique qui sera toujours plus impactante la première fous que vous 'finirez' le jeu après une longue aventure, seul ou accompagné d'amis durant votre voyage.
