@@ -1,3 +1,102 @@
 = Bienvenu sur le wiki Minecraft(LSE edition) ! =
 
-...
+
+= Bienvenue sur notre Wiki Minecraft ! =
+
+[[https://upload.wikimedia.org/wikipedia/commons/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png|width=800px,align=center,alt=Paysage Minecraft]]
+
+''Découvrez l'univers de Minecraft, son histoire, sa communauté, ses événements et son économie.''
+
+----
+
+'''MINECRAFT : BIEN PLUS QU'UN SIMPLE JEU VIDÉO'''
+
+'''Minecraft''' est un jeu vidéo de type sandbox (bac à sable), créé initialement par Markus Persson, connu sous le pseudonyme de Notch, et officiellement sorti le 18 novembre 2011.
+
+Développé par Mojang Studios, Minecraft est devenu l'un des jeux vidéo les plus populaires au monde.
+
+Son principe repose sur un univers composé de blocs dans lequel les joueurs peuvent explorer, construire, survivre et laisser libre cours à leur imagination.
+
+Mais Minecraft ne se limite pas à son gameplay. Au fil des années, il a développé une véritable culture, une communauté internationale, des événements incontournables et même une économie virtuelle.
+
+Ce Wiki vous invite à découvrir les différentes facettes de cet univers.
+
+----
+
+'''DÉCOUVREZ LES DIFFÉRENTES PARTIES DE NOTRE WIKI'''
+
+'''1. L'histoire de Minecraft'''
+
+Comment Minecraft est-il né ? Comment est-il devenu un phénomène mondial ?
+
+Découvrez les origines du jeu, ses grandes mises à jour et son évolution au fil des années.
+
+[[Histoire-de-Minecraft|→ Découvrir l'histoire de Minecraft]]
+
+----
+
+'''2. La communauté Minecraft'''
+
+Minecraft possède une communauté particulièrement active, qui contribue à faire vivre le jeu depuis ses débuts.
+
+Des serveurs multijoueurs aux créations de mods, en passant par le PvP et les créateurs de contenu, découvrez comment Minecraft est devenu un véritable phénomène social.
+
+[[La-communauté-de-Minecraft|→ Découvrir la communauté Minecraft]]
+
+----
+
+'''3. Les événements Minecraft'''
+
+Au cours de son histoire, Minecraft a organisé de nombreux événements permettant de réunir les joueurs et de présenter les nouveautés du jeu.
+
+Des premières MINECON aux événements Minecraft Live, ces rassemblements occupent une place importante dans l'histoire de Minecraft.
+
+[[Timeline-Minecraft-Live|→ Découvrir les événements Minecraft]]
+
+----
+
+'''4. Le marché économique de Minecraft'''
+
+Minecraft possède également sa propre économie, qui dépasse largement la simple vente du jeu.
+
+Entre les objets cosmétiques, les capes rares, les pseudonymes recherchés, les serveurs et les échanges entre joueurs, un véritable marché s'est développé autour de Minecraft.
+
+[[Marché-Economique|→ Explorer le marché économique de Minecraft]]
+
+----
+
+'''5. Minecraft, un jeu sans histoire ?'''
+
+Bien que Minecraft ne propose pas une histoire traditionnelle imposée aux joueurs, son univers regorge de mystères.
+
+Des légendes comme Herobrine aux théories sur les anciennes civilisations, les joueurs tentent depuis des années de comprendre les secrets du jeu.
+
+[[Minecraft, un jeu sans histoire|→ Découvrir les mythes et mystères de Minecraft]]
+
+----
+
+'''POURQUOI CE WIKI ?'''
+
+Ce Wiki a pour objectif de présenter Minecraft sous différents angles :
+
+* '''Historique''' : comprendre la création et l'évolution du jeu.
+* '''Communautaire''' : explorer les pratiques et les interactions entre joueurs.
+* '''Culturel''' : découvrir les événements, les mythes et les légendes.
+* '''Économique''' : analyser les marchés et les échanges autour du jeu.
+
+Notre objectif est de montrer que Minecraft est bien plus qu'un jeu vidéo : c'est un univers qui continue d'évoluer grâce à sa communauté.
+
+----
+
+'''TABLE DES MATIÈRES'''
+
+* [[Home|Accueil]]
+* [[Histoire-de-Minecraft|1. Historique de Minecraft]]
+* [[La-communauté-de-Minecraft|2. La communauté]]
+* [[Timeline-Minecraft-Live|3. Les événements Minecraft]]
+* [[Marché-Economique|4. Marché économique]]
+* [[Minecraft, un jeu sans histoire|5. Les mythes d'un jeu sans histoire]]
+
+----
+
+''Bonne exploration et bienvenue dans l'univers de Minecraft !''
