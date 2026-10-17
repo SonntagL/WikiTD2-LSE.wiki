@@ -1,11 +1,52 @@
 Grâce à sa charmante simplicité, son intemporalité et sa boucle de jeu laissant le joueur faire ce qu'il veut lorsqu'il le veut '''Minecraft''' s'est retrouvé être le jeu le plus moddé par sa communauté tout du long de ses 15 ans d'existence, avec plus de 100 000 mods ajoutant au jeu une variété de contenu, un nombre qui continue de grandir de nos jours tandis que sa communauté continue de créer de bien de nouvelle manières.
 
-Les mods '''Minecraft''' représentent aujourd'hui une partie intégrale de son identié, avec certian mods ayant inspiré les développeurs, et certain moddeurs reconnus devenant eux-mêmes des développeurs pour le jeu.
+Les mods '''Minecraft''' représentent aujourd'hui une partie intégrale de son identié, avec certain mods ayant inspiré les développeurs, et certain moddeurs reconnus devenant eux-mêmes des développeurs pour le jeu.
 
 == ModLoaders et Clients Minecraft ==
-Fabric, Forge, NeoForge, Quilt
+=== Pourquoi autant d'API de modding Minecraft ? ===
+Minecraft ne supporte pas directement les mods, il faut donc pour en charger passer par un ModLoader, une instance modifiée d'une version spécifique du jeu.
 
-CurseForge, Modrinth, Lunar Client, Quilt
+Parmis les Modloaders disponibles, 4 se différencient du reste : <br>
+Fabric, Forge, NeoForge et Quilt
+
+==== Forge ====
+Forge est le ModLoader le plus populaire depuis le début du modding Minecraft. Leurs objectif était de simplifier l’utilisation et la compatibilité des mods entre eux enn instaurant des bases communes, car en effet, avant son apparition chaque mod fonctionnait séparément, ce qui rendait la compatibilité difficile. <bre>
+De plus, il est facile de mettre la main sur de nombreux mods grâce à son Client et site internet CurseForge recensant une majeur partie des mods Minecrafts créés par la communauté. Oui, même les mods qui ne sont pas basés sur Forge y sont resencés.
+
+==== NeoForge ====
+De Forge est ensuite né NeoForge, une branche cherchant à améliorer les performance, créée par un petit groupe de fans dédiés de Forge souhaitant corriger des erreurs majeurs de performances et la lenteur des mises à jour de Forge. Grâce à sa base Forge, NeoForge est capable de faire tourner tout les mods Forge, même si les mods NeoForge ne sont pas tous capable de tourner sur Forge, de ce fait, NeoForge grandit extrêmement rapidement en popularité auprès des moddeurs expérimentés, et commence lentement à prendre la main sur les versions de Minecraft les plus récentes après la 1.20.
+
+==== Fabric ====
+Fabric quand à lui à décidé de concentrer ses efforts sur l'optimisation, la légèreté et simplicité de son API, permettant ainsi des mises à jours bien plus rapides de leurs client et des mods tournant dessus. De plus, Fabric est principalement connu pour l'optimisation qu'il offre au jeu, avec en plus de cela de nombreux mods d'optimisation disponibles et permettent aux machines les moins puissantes de quand même pouvoir jouer sans attendre plusieurs secondes entre chaque frames. Pour finir, du à la nature des mods Fabric imaginée pour la practicité et la qualité de vie, ses mods ne tournent généralement pas autour de la modification du gameplay (même si cela commence à changer récemment), permettant aux serveurs de tourner sur Fabric tout en permettant aux joueurs Vanilla(sans mods) de s'y connecter !<br>
+Malgré ces avantage majeurs, il faut se souvenir qu'aucune version de Fabric n'est disponible pour les version de Minecraft avant la 1.14, et la variété de mod est un peut plus petite que celle de Forge.
+
+==== Quilt ====
+Pour finir, Quilt est une petite branche de Fabric qui cherche à se différencier dans son leadership, devenant open-source et dirigé par la communauté. Il permet de tourner la plus part des mods Fabric et permet du modding plus poussé que ce dernier, en revanche, certaines compatibilités peuvent être perdues à cause de cela.
+
+=== Et comment on joue avec des mods ? ===
+Jouer avec des mods est facile une fois le ModLoader installé !<br>
+Il suffit de se rendre dans le fichier source du jeu, y ajouter un fichier "mods" que l'API détectera automatiquement, et y glisser vos mods.
+
+Maintenant, si vous souhaitez jouer avec un ModLoader différent où avec d'autre mods, le problème devient rapidement évident, déplacer des fichiers constamment peut être embêtant et prendre du temps, c'est pourquoi de nombreux Clients Minecraft ont été développé pour simplifier le processus, créant à la place leurs propre version du jeu que vous pouvez modifier autant que souhaité. Et si vous cassez votre jeu ? Il suffit juste de créer un nouveau profil !
+
+==== CurseForge ====
+CurseForge, ah CurseForge... Un classique, ils ont un [https://www.curseforge.com/ site internet] avec une très, TRÈS ''TRÈS'' large quantité de mods pour une grande variété de jeux. Minecraft n'est pas leurs coup d'essai !
+CurseForge ont également un Client qui permet de créer des profils de mods (ou modpacks) sur ces jeux, et facilement choisir quel expérience de jeu vous souhaitez : peut-être qu'aujourd'hui vous voulez vous occuper de votre ferme, faire du brassage et de l'élevage. Puis demain, vous allez combattre des dragons avec des armes à feu futuristes !<br>
+Curseforge supporte : Forge, NeoForge, Fabric, et Quilt.
+Malgré cela, CurseForge reste un logiciel ''lourd'' et ''lent'' qui ne pardonne pas les petite machines, en plus d'être intrusifs avec leurs insistance à propos de leurs différent services et leurs publicités.
+
+==== Modrinth ====
+Modrinth est un client très récent, datant seulement de 2020 mais se hissant à la hauteur de CurseForge dès sa sortie, étant capable de faire tout ce dont CurseForce est capable, tout en étant bien plus léger et rapide, ainsi que open-source. De plus, Modrinth reste innovateur, offrant aux utilisateurs des options d'organisations de modpack avancé, et une méthode plus simple de partage, ce que CurseForge s'est ensuite précépité à implémenter. (de plus, Modrinth permet d'importer des profils depuis CurseForge)<br>
+Modrinth a également son propre catalogue de mods, mais sont plus lent à accepter de nouveaux mods dessus afin d'éviter tout spam où contenu malicieux. Vous forcant télécharger certain mods via le catalogue de CurseForce.
+
+==== Prism Launcher ====
+Prism Launcher se concentre sur la liberté de ses utilisateurs, étant open-source et très customisable. Prism offre de nombreuses options de personnalisation de son interface, une méthode d'installation de masse d'un mod sur ses modpacks, de mise à jour automatique si désiré, et un management avancé des différent profils créés. <br>
+Cependant, une telle liberté viens avec un prix : contrairement à tous les autres clients, Prism n'empêchera pas les joueurs de faire certaines actions qui pourraient potentiellement être destructrices pour leurs modpacks, et du à son poid plume et ses nombreuses options, son interface reste assez basique et remplie de différent boutons et options.
+
+==== Lunar Client ====
+Contrairement aux précédent, <s>Lunar Client ne permet pas directement de charger des mods</s>*, car là n'est pas son intérêt principal, qui se penche à la place sur le Vanilla, en offrant de nombreux outils de gameplay : changer la météo, changer de mode de jeu facilement, aide de building, réduire ou cacher des effets visuel intrusifs, de la QoL, des améliorations dans le réalisme, de nettes améliorations de performances, en plus de preset prévus pour son utilisations sur certain serveurs l'autorisant. <br>
+<s>Malgré son manque de possibilité pour installer des mods, il apparait ici car il s'est trouvé une place parmis les clients Minecraft les plus utilisés, et ne pas permettre aux clients Vanilla d'être représenté ici aurait été injuste.</s>*<br>
+<blockquote>*information maintenant fausse, ils ont très récemment ajouté cette possibilité en glissant des mods dans le Launcher.</blockquote>
 
 == Anciennes générations de mods ==
 
@@ -13,4 +54,4 @@ CurseForge, Modrinth, Lunar Client, Quilt
 == Les mods maintenant ==
 
 
-= Nouveau ? Essayez ces mods ! ==
+== Nouveau ? Essaye ces mods ! ==
