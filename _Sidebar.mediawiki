@@ -12,7 +12,7 @@ __NOTOC__
 == La Communauté ==
 === [[La-communauté-de-Minecraft|La communauté]] ===
 === [[Minecraft, un jeu sans histoire|Les mythes d'un jeu sans histoire]] ===
-=== Le Modding Minecraft ===
+=== [[Modding-Minecraft|Le Modding Minecraft]] ===
 ----
 
 == SOURCES ==
