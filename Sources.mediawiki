@@ -1,5 +1,4 @@
-Samuel
-
+=== Samuel ===
 https://www.minecraft.net/fr-fr/store/minecraft-java-bedrock-edition-pc https://fr.minecraft.wiki/w/Manoir_des_bois/ https://fr.minecraft.wiki/w/Village/
 <br>
 https://minecraft.wiki/w/Desert_Pyramid/ 
@@ -33,8 +32,7 @@ https://fr.wikipedia.org/wiki/Swatting https://www.minecraft-france.fr/mods/
 https://www.minecraft-france.fr/resources-pack/
 <br>
 
-Evan 
-<br>
+=== Evan === 
 https://www.minecraft.net/fr-fr/live
 <br>
 https://minecraft.fandom.com/fr/wiki/%C3%89v%C3%A9nements_Minecraft_annuels
@@ -47,7 +45,7 @@ https://oguser.com/
 <br>
 https://minecraft.wiki/w/MINECON
 
-Lukas
-
+=== Lukas ===
 https://minecraftcreepypasta.fandom.com/wiki/Herobrine
+<br>
 https://www.reddit.com/r/GameTheorists/comments/vj5360
