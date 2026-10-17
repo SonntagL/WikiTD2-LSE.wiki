@@ -93,6 +93,8 @@ Notre objectif est de montrer que Minecraft est bien plus qu'un jeu vidéo : c'e
 * [[Timeline-Minecraft-Live|3. Les événements Minecraft]]
 * [[Marché-Economique|4. Marché économique]]
 * [[Minecraft, un jeu sans histoire|5. Les mythes d'un jeu sans histoire]]
+* [[Modding-Minecraft|6. Le Modding Minecraft]]
+
 
 ----
 
