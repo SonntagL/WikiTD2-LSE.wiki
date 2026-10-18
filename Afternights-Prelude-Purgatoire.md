@@ -123,8 +123,7 @@ Notre première partie, seulement composée d'une commande, va s'exécuter quand
 > `set dummy PurgatoryState 1`, sert à lancer la première Phase
 
 ### Phase 1 : initialisation
-Comme vous pouvez le voir (L.5-10), il y a deux petites sous-parties à cette phase : 
-#donner les tags purgatoire
+Comme vous pouvez le voir (L.5-10), il y a deux petites sous-parties à cette phase : donner des tags, et sauvegarder les positions des joueurs
 
 **(L.6)** `as @a[team=animatronic] if score @s has_killed matches 1 run tag @s add Executionner` on va retourner chercher l'animatronique tueuse pour lui donner le TAG "Executionneur"
 > `if score @s has_killed matches 1` cette variable ne peut pas avoir changé depuis la denière fois, l'exécution en chaine est trop rapide
