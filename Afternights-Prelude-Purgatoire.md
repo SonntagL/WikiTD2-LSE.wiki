@@ -16,7 +16,8 @@ Bien évidemment, ce système était plein de problèmes :<br>
 C'est pourquoi le projet original a été abandonné, à la faveur d'un remake qui adresserais de nombreux problèmes.<br>
 **Afternights : Prelude** tient à maintenir le même style de jeu, mais avec des changements notables : 
 * La composition des équipes à changé pour accommoder jusqu'à 2 Humains et 4 Animatroniques
-* La plsupart des systèmes de sécurité de la map ont été retirés, mais les Humains ont à la place accès à des capacités uniques et ne doivent survivre que 8min
+* Une nouvelle map à été créée, avec très peu de systèmes de sécurité, avec à la place des capacités uniques pour les humains
+* durée d'une partie réduite à 8min
 * Les Animatroniques ne travaillent plus en équipe, mais sont également les unes contre les autres, et seul celui à asséner le coup final à un Humain gagnera des points
 
 Mais ce qui restera sûrement le plus grand changement, est que les Humains ont maintenant 2 vies chacun, ce qui sera d'ailleurs le sujet de cette discussion : Le Purgatoire.
