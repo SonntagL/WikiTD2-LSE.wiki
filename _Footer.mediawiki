@@ -15,3 +15,4 @@ Wiki en français, écrit par :<br>
 * [https://github.com/SonntagL SonntagL]
 ** [[Minecraft, un jeu sans histoire|Les mythes d'un jeu sans histoire]]
 ** [[Modding-Minecraft|Le Modding Minecraft]]
+** [[Afternights-Prelude-Purgatoire|Afternights Prelude : Purgatoire]]
