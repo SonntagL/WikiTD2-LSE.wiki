@@ -96,7 +96,7 @@ Prenant pour exemple `datapacks/FNAF No-mod/data/map_fonctionality/function/map/
 > * les commentaires se font avec une dièse(#) avant la ligne
 > * quand `[...]/purgatory.mcfunction` est exécuté par le jeu, le fichier entier sera lu et toute les commande seront exécutées ligne par ligne
 
-Pour remédier à certain de ces problèmes j'ai séparé le code en 3 parties, effectué par la vérification répétée d'une variable au début qui permet l'exécution de ce qui viens après : `execute if score dummy PurgatoryState matches ...`
+Pour répondre à certaines limitations j'ai séparé le code en 3 parties, effectué par la vérification répétée d'une variable au début qui permet l'exécution de ce qui viens après : `execute if score dummy PurgatoryState matches ...`
 > * `dummy` est un utilisateur fictif, à qui il est possible d'attacher des scoreboards(des variables), ici "PurgatoryState", sans risquer de les perdre où de ne pas pouvoir le joindre parce que le joueur s'est déconnecté
 
 Dans les Datapacks Mincraft, il n'existe pas de vrai variable, mais les `scoreboard` en sont les remplacements parfait : on leurs donne un nom à leurs création, et une valeur que nous pouvons lire et changer.
