@@ -112,7 +112,7 @@ Notre première partie, seulement composée d'une commande, va s'exécuter quand
 > `as @a[team=humain]` @ est un désignateur d'entités <br>
 > @a cible seulement les joueurs <br>
 > [team=humain] est un filtre, ici, il permet de cibler tout les joueurs faisant partie de l'équipe "humains" <br>
-> Le Scoreboard "deaths" est un scoreboard automatique de Minecraft qui augment de 1 si le joueur en question est mort. <br>
+> Le Scoreboard "deaths" est un scoreboard automatique de Minecraft qui augment de 1 si le joueur en question est mort.
 
 `as @a[team=animatronic] if score @s has_killed matches 1..` 
 > de même, "has_killed" est un scoreboard automatique qui s'incrémente de 1 si le joueur en question a tué un autre joueur. <br>
@@ -126,20 +126,20 @@ Notre première partie, seulement composée d'une commande, va s'exécuter quand
 Comme vous pouvez le voir (L.5-10), il y a deux petites sous-parties à cette phase : donner des tags, et sauvegarder les positions des joueurs
 
 **(L.6)** `as @a[team=animatronic] if score @s has_killed matches 1 run tag @s add Executionner` on va retourner chercher l'animatronique tueuse pour lui donner le TAG "Executionneur"
-> `if score @s has_killed matches 1` cette variable ne peut pas avoir changé depuis la denière fois, l'exécution en chaine est trop rapide
+> `if score @s has_killed matches 1` cette variable ne peut pas avoir changé depuis la denière fois, l'exécution en chaine est trop rapide<br>
 > un "tag" minecraft peut être donné à toute entité où objet, et est généralement utilisé pour catégoriser ces derniers, ici, je m'en sert de filtre pour pouvoir remettre à 0 les variables utilisées précédemment sans perdre la trace de CE joueur
 
 > [!WARNING]
 > cette commande n'a pas d'équivalent pour l'Humain tué... car il est mort, et il n'est pas possible de modifier les attributs d'un joueur pendant les quelques millisecondes qu'il leurs prends de réapparaître. Cette partie est donc automatiquement réalisée par une autre fonction lorsqu'ils réapparaissent, et leurs donnent le tag **Damned** (comme dans "damné" aux enfers après la mort)
 
-**(L.9)** as @a[tag=Damned] at @s run summon armor_stand ~ ~ ~ {Marker:true,Invisible:true,NoGravity:true,Small:true,Tags:["DamnedSpot"]}<br>
-**(L.10)** as @a[tag=Executionner] at @s run summon armor_stand ~ ~ ~ {Marker:true,Invisible:true,NoGravity:true,Small:true,Tags:["ExecutionnerSpot"]}<br>
+**(L.9)** `as @a[tag=Damned] at @s run summon armor_stand ~ ~ ~ {Marker:true,Invisible:true,NoGravity:true,Small:true,Tags:["DamnedSpot"]}`<br>
+**(L.10)** `as @a[tag=Executionner] at @s run summon armor_stand ~ ~ ~ {Marker:true,Invisible:true,NoGravity:true,Small:true,Tags:["ExecutionnerSpot"]}`<br>
 deux commandes identiques pour les deux joueurs concernés afin de sauvegarder leurs positions actuelles sur la map et les y renvoyer s'ils sortent du Purgatoire
 > `run summon armor_stand ~ ~ ~` fait apparaitre(summon) l'entité [porte armure](https://minecraft.wiki/w/Armor_Stand) à la position actuelle(~) du joueur(X Y Z) <br>
 > j'ai choisis un porte armur car c'est une entité très customisable grâce à {} qui me permet de modifier ses attributs : <br>
 > {Marker:true} pour désactiver ses collisions <br>
 > {Invisible:true, NoGravity:true, Small:true} pour qu'il ne tombe pas s'il est au-dessus d'un trou, ne soit pas visible et n'encombre pas le passage d'autre joueurs ou détecteurs avec sa petite taille <br>
-> {Tags:["nomDuTag"]} afin de lui donner un tag, qui me permet de l'identifier plus tard
+> {Tags:["toto"]} afin de lui donner un tag, qui me permet de l'identifier plus tard
 
 **(L.12)** `run tp @a[tag=Executionner] @e[tag=PurgatoryStage,limit=1]` pour téléporter l'**Executionner** sur sa place désignée dans le Purgatoire
 > `@e` désigne toute les entités du monde <br>
@@ -172,32 +172,38 @@ deux commandes identiques pour les deux joueurs concernés afin de sauvegarder l
 # Phase 3 : Fin du Purgatoire
 de nouveau, on retrouve plusieurs sour-parties : des messages pour indiquer le résultat, la remise à 0 des variables de détection de la Phase 0, et renvoyer les joueurs sur la map. Nous n'allons pas parler des effets cosmétiques, mais seulement des commandes principales de la fonction.
 
-**(L.38)** `run scoreboard players reset @a has_killed`
+**(L.38)** `run scoreboard players reset @a has_killed` <br>
 **(L.39)** `run scoreboard players set @a[tag=Damned] deaths 5`
 remet à 0 les variables de détection de la Phase 0
 > `set @a[tag=Damned] deaths 5` 0 signifir que l'humain n'est jamais mort. 1 signifie que l'humain est mort pour la première fois (envoyé au purgatoire). 3 signifie qu'il est mort au purgatoire. On le met donc à 5, et sa prochaine mort incrémentera à 6, on garde 4 libre pour donner une marge d'erreur dans l'exécution des commandes.
 
-**(L.42)** `as @a[tag=Damned] at @s run tp @s @e[tag=DamnedSpot,limit=1]`
-**(L.43)** `as @a[tag=Executionner] at @s run tp @s @e[tag=ExecutionnerSpot,limit=1]`
-**(L.44)** `run kill @e[tag=DamnedSpot]`
-**(L.45)** `run kill @e[tag=ExecutionnerSpot]`
+**(L.42)** `as @a[tag=Damned] at @s run tp @s @e[tag=DamnedSpot,limit=1]`<br>
+**(L.43)** `as @a[tag=Executionner] at @s run tp @s @e[tag=ExecutionnerSpot,limit=1]`<br>
+**(L.44)** `run kill @e[tag=DamnedSpot]`<br>
+**(L.45)** `run kill @e[tag=ExecutionnerSpot]`<br>
 renvoyer les joueurs à leurs positions dans la map
 > `tp @s @e[tag=totoSpot,limit=1]` téléporte le joueur concerné à sa position associée
 > `run kill @e[tag=totoSpot]` retire le porte armure servant de point d'ancrage
 
-**(L.48)** `as @a[tag=Damned] run function role:remove_role`
-**(L.49)** `as @a[tag=Damned, tag=nightguard] run function role:nightguard`
-**(L.50)** `as @a[tag=Damned, tag=technician] run function role:technician`
+**(L.48)** `as @a[tag=Damned] run function role:remove_role`<br>
+**(L.49)** `as @a[tag=Damned, tag=nightguard] run function role:nightguard`<br>
+**(L.50)** `as @a[tag=Damned, tag=technician] run function role:technician`<br>
 rends aux joueur humains son role initial
 > comme expliqué précédemment durant la Phase 1, les commandes amenant l'humain au Purgatoire sont présentent sur une autre fonction qui lui retire toute ses capacités uniques, alors il faut le leurs rendre <br>
 > `run function role:remove_role` d'abord on leurs retire leurs role actuel... <br>
 > `@a[tag=Damned,tag=toto] run function role:toto` s'ils étaint "toto" avant de mourir, rendons leurs le role de Toto
 
-**(L.51)** `run tag @a remove Damned`
-**(L.52)** `run tag @a remove Executionner`
+**(L.51)** `run tag @a remove Damned`<br>
+**(L.52)** `run tag @a remove Executionner`<br>
 on leurs retire les rôles damné et exécutionneur
 
 **(L.54)** `run scoreboard players set dummy PurgatoryState 0` pour finir, on remet le Purgatoire à la Phase 0 pour le préparer à être réutilisé par l'autre joueur, ou bien lors de la prochaine partie
 
 ***
 
+**Afternights : Prelude** contient de nmobreuses mécaniques intéréssantes, mais j'ai choisi de parler de celle du Purgatoire car c'est de loin celle dont je suis le plus fière, celle que j'aime le plus, et qui m'a donné le plus de fil à retordre pour sa réalisation.
+
+Actuellement, le projet **Afternights : Prelude** contient un total de 4 datapacks, avec le datapack principal contenant 50+ fonctions différentes/un total de 1000+ lignes de codes.<br>
+Cependant, la raison pour laquelle ce projet est si lent en développement est surtout car c'est un side-project négligé et que retourner troubleshoot ses bugs demande de relire des lignes de codes écrites il y a quelques années de celà...
+
+J'espère que le projet à su piquer votre intérêt, et que vous avez apprécié votre lecture !
