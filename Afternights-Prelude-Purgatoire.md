@@ -160,7 +160,7 @@ deux commandes identiques pour les deux joueurs concernés afin de sauvegarder l
 **(L.22)** `run scoreboard players set dummy PurgatoryState 2`
 > sert à lancer la seconde Phase
 
-# Phase 2 : Purgatoire en cours
+### Phase 2 : Purgatoire en cours
 **(L.26)** `run scoreboard players remove dummy PurgatoryTimer 1`
 > décrémente de timer de 1 chaque exécution
 
@@ -169,7 +169,7 @@ deux commandes identiques pour les deux joueurs concernés afin de sauvegarder l
 **(L.29)** `if score dummy PurgatoryTimer matches ..0 run scoreboard players set dummy PurgatoryState 3` passer à la phase suivante quand le timer atteint 0
 > `PurgatoryTimer matches ..0` empêche l'exécution du reste de la commande si le timer n'est pas exactement à 0 ou en dessous
 
-# Phase 3 : Fin du Purgatoire
+### Phase 3 : Fin du Purgatoire
 de nouveau, on retrouve plusieurs sour-parties : des messages pour indiquer le résultat, la remise à 0 des variables de détection de la Phase 0, et renvoyer les joueurs sur la map. Nous n'allons pas parler des effets cosmétiques, mais seulement des commandes principales de la fonction.
 
 **(L.38)** `run scoreboard players reset @a has_killed` <br>
