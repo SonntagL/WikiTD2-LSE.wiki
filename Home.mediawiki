@@ -6,7 +6,7 @@
 
 ----
 
-'''MINECRAFT : BIEN PLUS QU'UN SIMPLE JEU VIDÉO'''
+= MINECRAFT : BIEN PLUS QU'UN SIMPLE JEU VIDÉO =
 
 '''Minecraft''' est un jeu vidéo de type sandbox (bac à sable), créé initialement par Markus Persson, connu sous le pseudonyme de Notch, et officiellement sorti le 18 novembre 2011.
 
@@ -20,7 +20,7 @@ Ce Wiki vous invite à découvrir les différentes facettes de cet univers.
 
 ----
 
-'''DÉCOUVREZ LES DIFFÉRENTES PARTIES DE NOTRE WIKI'''
+= DÉCOUVREZ LES DIFFÉRENTES PARTIES DE NOTRE WIKI =
 
 '''1. L'histoire de Minecraft'''
 
