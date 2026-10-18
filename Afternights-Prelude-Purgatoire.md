@@ -100,7 +100,8 @@ Pour répondre à certaines limitations j'ai séparé le code en 3 parties, effe
 > * `dummy` est un utilisateur fictif, à qui il est possible d'attacher des scoreboards(des variables), ici "PurgatoryState", sans risquer de les perdre où de ne pas pouvoir le joindre parce que le joueur s'est déconnecté
 
 Dans les Datapacks Mincraft, il n'existe pas de vrai variable, mais les `scoreboard` en sont les remplacements parfait : on leurs donne un nom à leurs création, et une valeur que nous pouvons lire et changer.
-> ici, "PurgatoryState" me permet d'évaluer à quel étape en est l'exécution de cette fonction
+> ici, "PurgatoryState" me permet d'évaluer à quel étape en est l'exécution de cette fonction <br>
+> l'initialisation d'un scoreboard est global au monde sur lequel on joue, alors la création de tout les scoreboard est au moment de l'exécution de cette fonction déjà effectuée par le `setup.mcfunction`
 
 ### Phase 0 : détection
 Notre première partie, seulement composée d'une commande, va s'exécuter quand le Purgatoire n'est pas en cours et vérifier si un humain est mort, suite à quoi il va avancer la variable "PurgatoryState" à 1 afin de lancer la phase d'initialisation du Purgatoire
