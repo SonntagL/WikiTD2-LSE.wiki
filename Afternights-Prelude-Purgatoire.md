@@ -156,8 +156,47 @@ deux commandes identiques pour les deux joueurs concernés afin de sauvegarder l
 **(L.18)** `run scoreboard players set dummy PurgatoryTimer 600` initialiser le compteur du Purgatoire
 > Minecraft fonctionne en "[Ticks](https://minecraft.wiki/w/Tick)" tout comme de nombreux jeux, il y a 20 ticks chaque seconde, et chaque tick le scoreboard descend de 1, c'est pourquoi le timer est initialisé à 600t pour 30s
 
-`run scoreboard players set dummy PurgatoryState 2`
+**(L.22)** `run scoreboard players set dummy PurgatoryState 2`
 > sert à lancer la seconde Phase
 
-# Phase 2 : en cours
+# Phase 2 : Purgatoire en cours
+**(L.26)** `run scoreboard players remove dummy PurgatoryTimer 1`
+> décrémente de timer de 1 chaque exécution
+
+**(L.28)** `run execute store result bossbar 1 value run scoreboard players add dummy PurgatoryTimer 0` mise à jour de l'élément visuel du timer
+
+**(L.29)** `if score dummy PurgatoryTimer matches ..0 run scoreboard players set dummy PurgatoryState 3` passer à la phase suivante quand le timer atteint 0
+> `PurgatoryTimer matches ..0` empêche l'exécution du reste de la commande si le timer n'est pas exactement à 0 ou en dessous
+
+# Phase 3 : Fin du Purgatoire
+de nouveau, on retrouve plusieurs sour-parties : des messages pour indiquer le résultat, la remise à 0 des variables de détection de la Phase 0, et renvoyer les joueurs sur la map. Nous n'allons pas parler des effets cosmétiques, mais seulement des commandes principales de la fonction.
+
+**(L.38)** `run scoreboard players reset @a has_killed`
+**(L.39)** `run scoreboard players set @a[tag=Damned] deaths 5`
+remet à 0 les variables de détection de la Phase 0
+> `set @a[tag=Damned] deaths 5` 0 signifir que l'humain n'est jamais mort. 1 signifie que l'humain est mort pour la première fois (envoyé au purgatoire). 3 signifie qu'il est mort au purgatoire. On le met donc à 5, et sa prochaine mort incrémentera à 6, on garde 4 libre pour donner une marge d'erreur dans l'exécution des commandes.
+
+**(L.42)** `as @a[tag=Damned] at @s run tp @s @e[tag=DamnedSpot,limit=1]`
+**(L.43)** `as @a[tag=Executionner] at @s run tp @s @e[tag=ExecutionnerSpot,limit=1]`
+**(L.44)** `run kill @e[tag=DamnedSpot]`
+**(L.45)** `run kill @e[tag=ExecutionnerSpot]`
+renvoyer les joueurs à leurs positions dans la map
+> `tp @s @e[tag=totoSpot,limit=1]` téléporte le joueur concerné à sa position associée
+> `run kill @e[tag=totoSpot]` retire le porte armure servant de point d'ancrage
+
+**(L.48)** `as @a[tag=Damned] run function role:remove_role`
+**(L.49)** `as @a[tag=Damned, tag=nightguard] run function role:nightguard`
+**(L.50)** `as @a[tag=Damned, tag=technician] run function role:technician`
+rends aux joueur humains son role initial
+> comme expliqué précédemment durant la Phase 1, les commandes amenant l'humain au Purgatoire sont présentent sur une autre fonction qui lui retire toute ses capacités uniques, alors il faut le leurs rendre <br>
+> `run function role:remove_role` d'abord on leurs retire leurs role actuel... <br>
+> `@a[tag=Damned,tag=toto] run function role:toto` s'ils étaint "toto" avant de mourir, rendons leurs le role de Toto
+
+**(L.51)** `run tag @a remove Damned`
+**(L.52)** `run tag @a remove Executionner`
+on leurs retire les rôles damné et exécutionneur
+
+**(L.54)** `run scoreboard players set dummy PurgatoryState 0` pour finir, on remet le Purgatoire à la Phase 0 pour le préparer à être réutilisé par l'autre joueur, ou bien lors de la prochaine partie
+
+***
 
